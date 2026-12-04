@@ -14,7 +14,6 @@ DOMAIN-SUFFIX,feverhub.ai
 DOMAIN-SUFFIX,sehuatang.org
 DOMAIN-SUFFIX,storage.googleapis.com
 DOMAIN-SUFFIX,hamreus.com
-DOMAIN-SUFFIX,labnana.com
 DOMAIN-SUFFIX,huarun.win
 DOMAIN-SUFFIX,imgly.net
 DOMAIN-SUFFIX,huangguoai.com
@@ -26,11 +25,9 @@ DOMAIN-SUFFIX,18j.chunxiaoai.app
 DOMAIN-KEYWORD,1e100
 
 # 国外DNS
-DOMAIN-SUFFIX,dns.google
 DOMAIN-SUFFIX,1dot1dot1dot1.cloudflare-dns.com
 DOMAIN-SUFFIX,dot.sb
 DOMAIN-SUFFIX,dns.umbrella.com
-DOMAIN-SUFFIX,dns.quad9.net
 DOMAIN-SUFFIX,dns.google
 DOMAIN-SUFFIX,cloudflare-dns.com
 DOMAIN-SUFFIX,doh.dns.sb
